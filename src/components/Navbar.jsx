@@ -5,7 +5,6 @@ import { useI18n } from '../i18n/useI18n.js'
 const LINKS = [
   { key: 'howItWorks', href: '#how-it-works' },
   { key: 'catalog', href: '#catalog' },
-  { key: 'pricing', href: '#pricing' },
 ]
 
 function LanguageSwitch() {

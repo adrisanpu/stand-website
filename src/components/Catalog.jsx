@@ -1,4 +1,4 @@
-import { ArrowUpRight, Play } from 'lucide-react'
+import { Play } from 'lucide-react'
 import { useState } from 'react'
 import GamePreviewDialog from './GamePreviewDialog'
 import { useI18n } from '../i18n/useI18n.js'
@@ -28,7 +28,6 @@ export default function Catalog() {
           <h2 className="section-title">{copy.title1} <span className="text-[#9c4700]">{copy.title2}</span></h2>
           <p className="body-copy mt-5">{copy.subtitle}</p>
         </div>
-        <a href="#pricing" className="text-link shrink-0">{messages.mobileCta.label} <ArrowUpRight size={16} aria-hidden="true" /></a>
       </div>
 
       {[true, false].map((featured) => (

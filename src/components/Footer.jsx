@@ -6,7 +6,6 @@ const LOGO_IMAGE = '/images/logo_stand_letters_black.webp'
 const NAV_HREFS = [
   { key: 'howItWorks', href: '#how-it-works' },
   { key: 'catalog', href: '#catalog' },
-  { key: 'pricing', href: '#pricing' },
   { key: 'contact', href: '#contact' },
 ]
 

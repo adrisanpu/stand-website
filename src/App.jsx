@@ -4,11 +4,9 @@ import Hero from './components/Hero'
 import About from './components/About'
 import ClientLogos from './components/ClientLogos'
 import Catalog from './components/Catalog'
-import Pricing from './components/Pricing'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 import HowItWorks from './components/HowItWorks'
-import MobileCTA from './components/MobileCTA'
 
 export default function App() {
   const [menuOpen, setMenuOpen] = useState(false)
@@ -21,11 +19,9 @@ export default function App() {
         <HowItWorks />
         <Catalog />
         <ClientLogos />
-        <Pricing />
         <Contact />
       </main>
       <Footer />
-      <MobileCTA menuOpen={menuOpen} />
     </div>
   )
 }
