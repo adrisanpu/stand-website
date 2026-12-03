@@ -1,37 +1,34 @@
-# Stand website
+# Stand · Web comercial
 
-The public marketing website for Stand. This is a separate React/Vite repository
-from the event application (`stand-frontend`) and the AWS API (`stand-backend`).
-Changes here do not automatically change game screens or backend behavior.
+Web pública de presentación de Stand, creada con React y Vite. Es un repositorio
+independiente de la [aplicación de juegos](https://github.com/adrisanpu/stand-frontend)
+y del [backend](https://github.com/adrisanpu/stand-backend).
 
-## Local development
+## Puesta en marcha
 
-Use Node.js 20 (the version used by CI) and npm. From this repository's root:
+Con **Node.js 20** y npm, desde la raíz de este repositorio:
 
 ```bash
 npm ci
 npm run dev
 ```
 
-Vite prints the local URL. Use `npm run build` to generate `dist/` and
-`npm run preview` to serve that production build locally. CI runs `npm ci` and
-`npm run build` for pull requests to `dev` and `main`. `amplify.yml` describes
-the hosted build; local builds do not deploy the site.
+Vite muestra la URL local. `npm run build` genera `dist/` y `npm run preview`
+permite previsualizar ese build. El CI ejecuta instalación y build en las PR
+hacia `dev` y `main`; el build local no publica la web.
 
-## Where to work
+## Dónde trabajar
 
-- `src/App.jsx` and `src/components/`: page structure and sections.
-- `src/locales/` and `src/i18n/`: language content and selection.
-- `src/data/`, `src/constants/` and `public/`: site data and static assets.
-- `src/index.css` and `tailwind.config.js`: styling.
+| Ruta | Contenido |
+|---|---|
+| `src/App.jsx` y `src/components/` | Estructura y secciones |
+| `src/locales/` y `src/i18n/` | Textos e idiomas |
+| `src/data/`, `src/constants/` y `public/` | Datos y recursos |
+| `src/index.css` y `tailwind.config.js` | Estilos |
 
-Keep Spanish and English content consistent when editing copy. Only add assets
-that are authorized for use, and optimize them for web delivery.
+Mantén coherentes los textos en español e inglés y optimiza los recursos para
+web. Utiliza únicamente imágenes y otros activos con autorización de uso.
 
-## Collaboration
-
-Work on a descriptive branch from the agreed up-to-date base, inspect
-`git status` and the diff before committing, and open a pull request for review.
-Do not commit credentials, local environment files, generated dependencies or
-unnecessary large files. Coordinate any links or integration changes with the
-other repositories and obtain authorization before deployment.
+Trabaja en una rama de tarea, revisa el diff y abre una PR. No incluyas
+credenciales, dependencias generadas ni archivos temporales; coordina los
+cambios entre repositorios y solicita autorización antes de desplegar.
