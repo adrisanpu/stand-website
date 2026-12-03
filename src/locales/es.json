@@ -38,28 +38,10 @@
     "chip1": "Experiencia",
     "chip2": "Datos de participación"
   },
-  "about": {
-    "kicker": "Dos pilares para tus eventos",
-    "title1": "Mejora la experiencia.",
-    "title2": "Recopila datos.",
-    "intro": "Stand ayuda a marcas y agencias a mejorar cada visita con experiencias participativas y a recopilar datos de juego y resultados para entender la respuesta del público.",
-    "pillars": [
-      {
-        "title": "Mejora la experiencia de cada visita",
-        "description": "Ofrece una dinámica de marca personalizable que invite a participar y aporte un momento agradable en tu feria o activación."
-      },
-      {
-        "title": "Recopila datos de participación",
-        "description": "Consulta los datos de las partidas y sus resultados. Según el plan, podrás exportarlos o añadir analítica postevento."
-      }
-    ],
-    "problemTitle": "Crea una experiencia y conoce su respuesta",
-    "problemBody": "En una feria, no basta con atraer miradas: también importa ofrecer una experiencia que invite a participar y entender cómo responde el público. Stand reúne dinámicas de marca con datos de participación y resultados."
-  },
   "howItWorks": {
     "kicker": "Cómo funciona",
     "title": "Una experiencia mejor, datos para aprender",
-    "subtitle": "Crea una dinámica de marca, activa la experiencia a tu manera y consulta los datos que genera el juego.",
+    "subtitle": "Ofrece una experiencia de marca que invite a participar y consulta los datos y resultados del juego. Según tu plan, podrás exportarlos o añadir analítica postevento.",
     "steps": [
       {
         "title": "Elige la dinámica",
@@ -130,7 +112,7 @@
       },
       {
         "tag": "Suerte y premios",
-        "title": "RULET4",
+        "title": "RULETA",
         "description": "Personaliza una ruleta de premios o retos para proponer sorteos y dinámicas a los visitantes."
       },
       {

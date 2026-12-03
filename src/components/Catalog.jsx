@@ -4,7 +4,7 @@ import GamePreviewDialog from './GamePreviewDialog'
 import { useI18n } from '../i18n/useI18n.js'
 
 const GAMES = [
-  { index: 1, image: 'ruleta-logo', previewType: 'RULET4', featured: true },
+  { index: 1, image: 'ruleta-logo', previewType: 'RULETA', featured: true },
   { index: 2, image: 't1mer-logo', previewType: 'T1MER', featured: true },
   { index: 7, image: 'stack-logo', extension: 'png', previewType: 'STACK', featured: true },
   { index: 8, image: 'basket-logo', previewType: 'BASKET', featured: true },

@@ -9,6 +9,7 @@ export default function HowItWorks() {
 
   return (
     <section id="how-it-works" className="border-y border-brand-line bg-[#f0eee8]">
+      <span id="about" aria-hidden="true" />
       <div className="section-shell">
         <div className="max-w-2xl">
           <p className="eyebrow">{copy.kicker}</p>

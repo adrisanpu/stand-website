@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
-import About from './components/About'
 import ClientLogos from './components/ClientLogos'
 import Catalog from './components/Catalog'
 import Contact from './components/Contact'
@@ -15,7 +14,6 @@ export default function App() {
       <Navbar menuOpen={menuOpen} onMenuChange={setMenuOpen} />
       <main id="main" tabIndex={-1}>
         <Hero />
-        <About />
         <HowItWorks />
         <Catalog />
         <ClientLogos />
