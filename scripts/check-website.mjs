@@ -32,11 +32,7 @@ assert.equal(new Set(catalogEntries.map((entry) => entry[1])).size, catalogEntri
 for (const [, index, , options] of catalogEntries) {
   const game = es.catalog.games[Number(index)]
   assert.ok(game, `Invalid catalog index: ${index}`)
-  if (/previewType:\s*null/.test(options)) {
-    assert.equal(game.title, 'IMPOSTOR', 'Only IMPOSTOR currently lacks a public demo')
-  } else {
-    assert.equal(options.match(/previewType:\s*'([^']+)'/)?.[1], game.title, `Wrong preview for ${game.title}`)
-  }
+  assert.equal(options.match(/previewType:\s*'([^']+)'/)?.[1], game.title, `Wrong preview for ${game.title}`)
 }
 assert.ok(es.catalog.games.some((game) => game.title === 'BASKET'), 'BASKET must be available in the catalog')
 for (const title of ['DRIVE', 'IMPOSTOR']) {

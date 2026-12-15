@@ -125,16 +125,6 @@
         "description": "Encuentra en la sala a la persona asignada e intercambiad códigos. Una dinámica para facilitar nuevas conversaciones."
       },
       {
-        "tag": "Conectar a las personas",
-        "title": "CUPIDO",
-        "description": "Responde al cuestionario, descubre la compatibilidad en un semáforo y encuentra a tu pareja para validar el código."
-      },
-      {
-        "tag": "Romper el hielo",
-        "title": "SEMAFORO",
-        "description": "Responde a un quiz cruzado y descubre el resultado con un semáforo de colores: una excusa para conversar."
-      },
-      {
         "tag": "Precisión y habilidad",
         "title": "STACK",
         "description": "Apila bloques en un arcade 3D. Toca en el momento justo, encadena colocaciones perfectas y construye la torre más alta."

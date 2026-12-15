@@ -87,7 +87,6 @@ El mosaico es decorativo y estático; sus imágenes no abren demos.
 El catálogo reutiliza estas capturas y la de LETRAS para mostrar
 las vistas de juego completas, sin recortarlas, en una única fila con scroll
 lateral, botones de navegación y acceso por teclado y gestos nativos.
-CUPIDO y SEMAFORO conservan
 sus logotipos. DRIVE abre su demo mediante `/preview/DRIVE`; IMPOSTOR se
 presenta con su logotipo y sin botón de prueba mientras no tenga demo pública.
 LETRAS tampoco ofrece demo hasta que `/preview/LETRAS` esté desplegada en la

@@ -125,16 +125,6 @@
         "description": "Find your assigned match in the room and exchange codes. A way to spark new conversations."
       },
       {
-        "tag": "Bring people together",
-        "title": "CUPIDO",
-        "description": "Answer a questionnaire, see compatibility on a traffic light, then find your match and validate the code."
-      },
-      {
-        "tag": "Break the ice",
-        "title": "SEMAFORO",
-        "description": "Answer a cross-quiz and reveal the result with a colored traffic light: a reason to start a conversation."
-      },
-      {
         "tag": "Precision and skill",
         "title": "STACK",
         "description": "Stack blocks in a 3D arcade game. Tap at the right moment, chain perfect placements, and build the tallest tower."

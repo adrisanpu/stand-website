@@ -3,6 +3,7 @@ import { RotateCcw, X } from 'lucide-react'
 
 const APP_URL = import.meta.env.VITE_APP_URL
   || (import.meta.env.DEV ? 'http://localhost:5173' : 'https://playstand.app')
+const DEV_PREVIEW_GAMES = new Set(['BASKET', 'DRIVE', 'LETRAS', 'IMPOSTOR', 'RULETA'])
 
 export default function GamePreviewDialog({ game, locale, onClose }) {
   const dialogRef = useRef(null)
@@ -20,8 +21,8 @@ export default function GamePreviewDialog({ game, locale, onClose }) {
   if (!game) return null
 
   const closeLabel = locale === 'en' ? 'Close game preview' : 'Cerrar vista previa'
-  const previewAppUrl = game.previewType === 'BASKET'
-    ? import.meta.env.VITE_BASKET_APP_URL || APP_URL
+  const previewAppUrl = DEV_PREVIEW_GAMES.has(game.previewType)
+    ? import.meta.env.VITE_DEV_PREVIEW_APP_URL || import.meta.env.VITE_BASKET_APP_URL || APP_URL
     : APP_URL
   const source = `${previewAppUrl}/preview/${encodeURIComponent(game.previewType)}?lang=${locale}&embedded=1`
 
