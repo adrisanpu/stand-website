@@ -33,7 +33,7 @@
 - Warm light surfaces (`brand.paper`), charcoal text and orange CTAs with dark text. No continuous decorative animation.
 - Typography: Space Grotesk headings and DM Sans body.
 - Shared classes in `src\index.css`: `section-shell`, `eyebrow`, `section-title`, `body-copy`, `button-primary`, `button-secondary`, `text-link`, `field`.
-- Use optimized WebP assets in `public\` and retain source images. The wordmark is `/images/logo_stand_letters_black.webp`; the icon is `/images/stand-logo.png`.
+- Use optimized assets in `public\`. The UI wordmark is `src/components/Wordmark.jsx` (Space Grotesk 700); transparent exports are `/images/stand-logo-dark.png`, `/images/stand-logo-light.png`, and `/images/stand-logo-dot.png`. The favicon uses the dot.
 - Preserve intrinsic image proportions. Respect EXIF orientation when generating derivatives; show pilot photos without cropping. Below-fold images are lazy-loaded with explicit dimensions.
 - Copy lives in `src\locales\es.json` and `en.json`; preserve translation and placeholder parity. Focus on brands and agencies, participation, experience and optional contact capture.
 - Keep proof factual: Zoco is a nightclub pilot with 257 users, not a corporate reference. Never fabricate testimonials, metrics or product screenshots.

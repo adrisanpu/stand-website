@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url'
 import { join } from 'node:path'
 import { pilots } from '../src/data/pilots.js'
 import { BRAND_DARK, BRAND_ORANGE } from '../src/constants/brandColors.js'
+import tailwindConfig from '../tailwind.config.js'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
 const read = (path) => readFileSync(join(root, path), 'utf8')
@@ -31,11 +32,33 @@ assert.equal(new Set(catalogEntries.map((entry) => entry[1])).size, catalogEntri
 for (const [, index, , options] of catalogEntries) {
   const game = es.catalog.games[Number(index)]
   assert.ok(game, `Invalid catalog index: ${index}`)
-  assert.equal(options.match(/previewType:\s*'([^']+)'/)?.[1], game.title, `Wrong preview for ${game.title}`)
+  if (/previewType:\s*null/.test(options)) {
+    assert.equal(game.title, 'IMPOSTOR', 'Only IMPOSTOR currently lacks a public demo')
+  } else {
+    assert.equal(options.match(/previewType:\s*'([^']+)'/)?.[1], game.title, `Wrong preview for ${game.title}`)
+  }
 }
 assert.ok(es.catalog.games.some((game) => game.title === 'BASKET'), 'BASKET must be available in the catalog')
-assert.equal(es.howItWorks.steps.length, 3)
-assert.equal(es.about.pillars.length, 3)
+for (const title of ['DRIVE', 'IMPOSTOR']) {
+  assert.ok(es.catalog.games.some((game) => game.title === title), `${title} must be available in the catalog`)
+}
+const heroColumns = JSON.parse(read('src/components/Hero.jsx').match(/const GAME_COLUMNS = (\[[\s\S]*?\n\])/)[1]
+  .replaceAll("'", '"').replace(/,\s*([\]}])/g, '$1'))
+assert.deepEqual([...new Set(heroColumns.flat())].sort(), ['ruleta', 'drive', 'basket', 't1mer', 'empareja2', 'stack'].sort())
+for (const name of new Set(heroColumns.flat())) {
+  assert.ok(existsSync(join(root, 'public/images/games', `${name}.webp`)), `Missing hero screenshot: ${name}`)
+}
+assert.equal(es.howItWorks.activation.options.length, 4)
+assert.ok(!read('src/components/HowItWorks.jsx').includes('copy.steps'), 'The three-step introduction must remain hidden')
+assert.deepEqual(Object.keys(es.dataValue.features).sort(), ['registration', 'crm', 'questionnaire', 'analytics', 'rewards'].sort())
+const appSource = read('src/App.jsx')
+assert.ok(appSource.indexOf('<HowItWorks />') < appSource.indexOf('<Catalog />'))
+assert.ok(appSource.indexOf('<Catalog />') < appSource.indexOf('<DataValue />'))
+assert.ok(appSource.indexOf('<DataValue />') < appSource.indexOf('<Contact />'))
+assert.ok(!appSource.includes('<ClientLogos />'), 'The pilot section must remain hidden for now')
+const catalogSource = read('src/components/Catalog.jsx')
+assert.ok(catalogSource.includes('GAMES.map(') && !catalogSource.includes('GAMES.filter('), 'All games must appear in one rail')
+assert.ok(catalogSource.includes('overflow-x-auto') && catalogSource.includes('shrink-0'), 'Catalog must scroll horizontally')
 
 for (const pilot of pilots) {
   for (const asset of [pilot.logo, ...pilot.photos.map((photo) => `/clients/${pilot.id}/${photo}`)]) {
@@ -72,6 +95,10 @@ function contrast(a, b) {
 }
 
 assert.ok(contrast(BRAND_DARK, BRAND_ORANGE) >= 4.5, 'CTA contrast must meet WCAG AA')
-assert.ok(contrast('#57534e', '#faf8f4') >= 4.5, 'Body copy contrast must meet WCAG AA')
-assert.ok(contrast('#9c4700', '#faf8f4') >= 4.5, 'Accent heading contrast must meet WCAG AA')
+const palette = tailwindConfig.theme.extend.colors.brand
+for (const background of [palette.paper, palette.surface, palette.raised]) {
+  for (const foreground of [palette.ink, palette.muted, palette.accent]) {
+    assert.ok(contrast(foreground, background) >= 4.5, `Insufficient light theme contrast: ${foreground} on ${background}`)
+  }
+}
 console.log('Website checks passed: translations, placeholders, content shape, assets and palette contrast.')

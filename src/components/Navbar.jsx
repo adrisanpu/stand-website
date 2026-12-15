@@ -1,10 +1,12 @@
 import { useEffect, useRef } from 'react'
 import { ArrowUpRight, Menu, X } from 'lucide-react'
 import { useI18n } from '../i18n/useI18n.js'
+import Wordmark from './Wordmark'
 
 const LINKS = [
   { key: 'howItWorks', href: '#how-it-works' },
   { key: 'catalog', href: '#catalog' },
+  { key: 'dataValue', href: '#data-value' },
 ]
 
 function LanguageSwitch() {
@@ -20,7 +22,7 @@ function LanguageSwitch() {
           aria-pressed={locale === language}
           aria-label={t(language === 'es' ? 'common.langEs' : 'common.langEn')}
           className={`min-h-12 min-w-12 rounded-control text-xs font-bold transition-colors ${
-            locale === language ? 'bg-brand-dark text-white' : 'text-brand-muted hover:bg-black/5'
+            locale === language ? 'bg-brand-orange text-brand-dark' : 'text-brand-muted hover:bg-brand-raised'
           }`}
         >
           {language.toUpperCase()}
@@ -70,11 +72,11 @@ export default function Navbar({ menuOpen, onMenuChange }) {
       </a>
       <nav aria-label={t('common.navigation')} className="mx-auto flex h-20 max-w-6xl items-center justify-between gap-3 px-6 sm:px-8">
         <a href="#hero" onClick={() => onMenuChange(false)} aria-label="Stand" className="flex min-h-12 shrink-0 items-center">
-          <img src="/images/logo_stand_letters_black.webp" alt="Stand" width="400" height="113" className="h-auto w-36 sm:w-40" />
+          <Wordmark className="text-[2.5rem] sm:text-[2.75rem]" />
         </a>
         <div className="hidden items-center gap-8 lg:flex">
           {LINKS.map((link) => (
-            <a key={link.key} href={link.href} className="flex min-h-12 items-center text-sm font-semibold text-brand-muted hover:text-brand-dark">
+            <a key={link.key} href={link.href} className="flex min-h-12 items-center text-sm font-semibold text-brand-muted hover:text-brand-accent">
               {t(`nav.${link.key}`)}
             </a>
           ))}
@@ -100,7 +102,7 @@ export default function Navbar({ menuOpen, onMenuChange }) {
       <div id="mobile-navigation" hidden={!menuOpen} className="border-t border-brand-line bg-brand-paper px-6 py-5 lg:hidden">
         <div className="mx-auto flex max-w-6xl flex-col gap-2">
           {[...LINKS, { key: 'contact', href: '#contact' }].map((link) => (
-            <a key={link.key} href={link.href} onClick={() => onMenuChange(false)} className="flex min-h-12 items-center rounded-control px-3 text-base font-semibold hover:bg-white">
+            <a key={link.key} href={link.href} onClick={() => onMenuChange(false)} className="flex min-h-12 items-center rounded-control px-3 text-base font-semibold hover:bg-brand-raised">
               {t(`nav.${link.key}`)}
             </a>
           ))}

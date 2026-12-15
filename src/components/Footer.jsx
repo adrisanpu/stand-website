@@ -1,11 +1,11 @@
 import { Instagram, Linkedin, Twitter } from 'lucide-react'
 import { useI18n } from '../i18n/useI18n.js'
-
-const LOGO_IMAGE = '/images/logo_stand_letters_black.webp'
+import Wordmark from './Wordmark'
 
 const NAV_HREFS = [
   { key: 'howItWorks', href: '#how-it-works' },
   { key: 'catalog', href: '#catalog' },
+  { key: 'dataValue', href: '#data-value' },
   { key: 'contact', href: '#contact' },
 ]
 
@@ -23,13 +23,7 @@ export default function Footer() {
     <footer id="footer" className="border-t border-brand-line bg-brand-paper px-6 py-8 text-brand-ink">
       <div className="mx-auto flex max-w-6xl flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex flex-col gap-2">
-          <img
-            src={LOGO_IMAGE}
-            alt="Stand"
-            width="400"
-            height="113"
-            className="h-auto w-28 self-start object-contain"
-          />
+          <Wordmark className="self-start text-3xl" />
           <p className="text-sm text-brand-muted">{messages.footer.tagline}</p>
         </div>
 
@@ -48,7 +42,7 @@ export default function Footer() {
         <div className="flex items-center gap-4">
           <a
             href="mailto:contact@playstand.app"
-            className="text-sm font-semibold text-brand-ink underline decoration-brand-orange underline-offset-4 hover:text-brand-orange-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-orange"
+            className="text-sm font-semibold text-brand-ink underline decoration-brand-orange underline-offset-4 hover:text-brand-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-orange"
           >
             {messages.footer.email}
           </a>
