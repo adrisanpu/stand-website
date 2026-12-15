@@ -11,7 +11,7 @@ const GAMES = [
   { index: 4, image: 'games/stack', previewType: 'STACK', screenshot: true },
   { index: 0, image: 'games/letras', previewType: 'LETRAS', screenshot: true },
   { index: 3, image: 'games/empareja2', previewType: 'EMPAREJA2', screenshot: true },
-  { index: 7, image: 'impostor-logo', previewType: 'IMPOSTOR' },
+  { index: 7, image: 'games/impostor', previewType: 'IMPOSTOR', screenshot: true },
 ]
 
 export default function Catalog() {

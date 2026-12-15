@@ -84,14 +84,12 @@ cuando sea necesario. Los originales de esta renovación se conservan
 en el espacio de sesión; la web solo sirve los WebP optimizados.
 El mosaico es decorativo y estático; sus imágenes no abren demos.
 
-El catálogo reutiliza estas capturas y la de LETRAS para mostrar
+El catálogo reutiliza estas capturas y las de LETRAS e IMPOSTOR para mostrar
 las vistas de juego completas, sin recortarlas, en una única fila con scroll
-lateral, botones de navegación y acceso por teclado y gestos nativos.
-sus logotipos. DRIVE abre su demo mediante `/preview/DRIVE`; IMPOSTOR se
-presenta con su logotipo y sin botón de prueba mientras no tenga demo pública.
-LETRAS tampoco ofrece demo hasta que `/preview/LETRAS` esté desplegada en la
-aplicación de producción. Mantén `previewType: null` en ambas fichas hasta que
-sus rutas públicas sean funcionales.
+lateral, botones de navegación y acceso por teclado y gestos nativos. Todos los
+juegos del catálogo abren su vista previa interactiva mediante
+`/preview/<TIPO>` (con `RULETA`, `DRIVE`, `BASKET`, `LETRAS` e `IMPOSTOR`
+apuntando a la aplicación `dev` mientras sus demos estén en fase de prueba).
 
 Trabaja en una rama de tarea, revisa el diff y abre una PR. No incluyas
 credenciales, dependencias generadas ni archivos temporales; coordina los
