@@ -105,9 +105,9 @@
     "socialLabel": "Para conectar a las personas",
     "games": [
       {
-        "tag": "Ingenio y velocidad",
-        "title": "L3TRAS",
-        "description": "Ordena tus letras para formar la palabra objetivo antes que el resto. El ranking es opcional."
+        "tag": "Álbum y equipo",
+        "title": "LETRAS",
+        "description": "Reúne los cromos de tu grupo e introduce sus códigos en el álbum para completar la palabra objetivo sin límite de tiempo."
       },
       {
         "tag": "Suerte y premios",
@@ -133,11 +133,6 @@
         "tag": "Romper el hielo",
         "title": "SEMAFORO",
         "description": "Responde a un quiz cruzado y descubre el resultado con un semáforo de colores: una excusa para conversar."
-      },
-      {
-        "tag": "Contenido de marca",
-        "title": "INFOCARDS",
-        "description": "Presenta información en tarjetas visuales. Sube un PDF o imágenes para generar las tarjetas con IA."
       },
       {
         "tag": "Precisión y habilidad",

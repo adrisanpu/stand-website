@@ -67,7 +67,7 @@ Para renovarlas, ejecuta la aplicación de juegos desde su propio directorio,
 abre `/preview/<TIPO>?lang=es&embedded=1` con un viewport de 480 × 800
 y captura el elemento `.participant-preview` cuando termine de cargar.
 Inicia la partida en DRIVE, T1MER, STACK y BASKET; captura T1MER antes de que se
-oculte el cronómetro y STACK antes del resultado. En L3TRAS, añade el
+oculte el cronómetro y STACK antes del resultado. En LETRAS, añade el
 código simulado propio `1000`. No uses datos de participantes reales.
 Para STACK, configura la captura con `skin: 'pizza'`. Para EMPAREJA2,
 usa `numPairs: 1` y `catalogPairs` con Mario y Luigi, la pareja de
@@ -84,13 +84,15 @@ cuando sea necesario. Los originales de esta renovación se conservan
 en el espacio de sesión; la web solo sirve los WebP optimizados.
 El mosaico es decorativo y estático; sus imágenes no abren demos.
 
-El catálogo reutiliza estas capturas y las de L3TRAS e INFOCARDS para mostrar
+El catálogo reutiliza estas capturas y la de LETRAS para mostrar
 las vistas de juego completas, sin recortarlas, en una única fila con scroll
 lateral, botones de navegación y acceso por teclado y gestos nativos.
 CUPIDO y SEMAFORO conservan
 sus logotipos. DRIVE abre su demo mediante `/preview/DRIVE`; IMPOSTOR se
 presenta con su logotipo y sin botón de prueba mientras no tenga demo pública.
-Mantén `previewType: null` en esa ficha hasta que exista una ruta funcional.
+LETRAS tampoco ofrece demo hasta que `/preview/LETRAS` esté desplegada en la
+aplicación de producción. Mantén `previewType: null` en ambas fichas hasta que
+sus rutas públicas sean funcionales.
 
 Trabaja en una rama de tarea, revisa el diff y abre una PR. No incluyas
 credenciales, dependencias generadas ni archivos temporales; coordina los

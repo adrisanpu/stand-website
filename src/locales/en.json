@@ -105,9 +105,9 @@
     "socialLabel": "For bringing people together",
     "games": [
       {
-        "tag": "Wit and speed",
-        "title": "L3TRAS",
-        "description": "Arrange your letters to spell the target word before the others. The leaderboard is optional."
+        "tag": "Sticker album & team",
+        "title": "LETRAS",
+        "description": "Collect your group's stickers and enter their codes in the album to complete the target word with no time limit."
       },
       {
         "tag": "Chance and prizes",
@@ -133,11 +133,6 @@
         "tag": "Break the ice",
         "title": "SEMAFORO",
         "description": "Answer a cross-quiz and reveal the result with a colored traffic light: a reason to start a conversation."
-      },
-      {
-        "tag": "Branded content",
-        "title": "INFOCARDS",
-        "description": "Present information as visual cards. Upload a PDF or images to generate the cards with AI."
       },
       {
         "tag": "Precision and skill",

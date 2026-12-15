@@ -5,14 +5,13 @@ import { useI18n } from '../i18n/useI18n.js'
 
 const GAMES = [
   { index: 1, image: 'games/ruleta', previewType: 'RULETA', screenshot: true },
-  { index: 9, image: 'games/drive', previewType: 'DRIVE', screenshot: true },
-  { index: 8, image: 'games/basket', previewType: 'BASKET', screenshot: true },
+  { index: 8, image: 'games/drive', previewType: 'DRIVE', screenshot: true },
+  { index: 7, image: 'games/basket', previewType: 'BASKET', screenshot: true },
   { index: 2, image: 'games/t1mer', previewType: 'T1MER', screenshot: true },
-  { index: 7, image: 'games/stack', previewType: 'STACK', screenshot: true },
-  { index: 0, image: 'games/l3tras', previewType: 'L3TRAS', screenshot: true },
-  { index: 6, image: 'games/infocards', previewType: 'INFOCARDS', screenshot: true },
+  { index: 6, image: 'games/stack', previewType: 'STACK', screenshot: true },
+  { index: 0, image: 'games/letras', previewType: null, screenshot: true },
   { index: 3, image: 'games/empareja2', previewType: 'EMPAREJA2', screenshot: true },
-  { index: 10, image: 'impostor-logo', previewType: null },
+  { index: 9, image: 'impostor-logo', previewType: null },
   { index: 4, image: 'cupido-logo', previewType: 'CUPIDO' },
   { index: 5, image: 'semaforo-logo', previewType: 'SEMAFORO' },
 ]
