@@ -1,11 +1,11 @@
 import { useState } from 'react'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
-import ClientLogos from './components/ClientLogos'
 import Catalog from './components/Catalog'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 import HowItWorks from './components/HowItWorks'
+import DataValue from './components/DataValue'
 
 export default function App() {
   const [menuOpen, setMenuOpen] = useState(false)
@@ -16,7 +16,7 @@ export default function App() {
         <Hero />
         <HowItWorks />
         <Catalog />
-        <ClientLogos />
+        <DataValue />
         <Contact />
       </main>
       <Footer />

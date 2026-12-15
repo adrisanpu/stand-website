@@ -28,10 +28,10 @@ function PilotPhotos({ pilot }) {
         </p>
         {count > 1 && (
           <div className="flex gap-2">
-            <button type="button" onClick={() => setIndex((current) => (current - 1 + count) % count)} aria-label={t('common.photoPrev')} className="flex h-12 w-12 items-center justify-center rounded-control border border-brand-line bg-white hover:border-brand-ink">
+            <button type="button" onClick={() => setIndex((current) => (current - 1 + count) % count)} aria-label={t('common.photoPrev')} className="flex h-12 w-12 items-center justify-center rounded-control border border-brand-line bg-brand-raised hover:border-brand-orange">
               <ChevronLeft size={20} aria-hidden="true" />
             </button>
-            <button type="button" onClick={() => setIndex((current) => (current + 1) % count)} aria-label={t('common.photoNext')} className="flex h-12 w-12 items-center justify-center rounded-control border border-brand-line bg-white hover:border-brand-ink">
+            <button type="button" onClick={() => setIndex((current) => (current + 1) % count)} aria-label={t('common.photoNext')} className="flex h-12 w-12 items-center justify-center rounded-control border border-brand-line bg-brand-raised hover:border-brand-orange">
               <ChevronRight size={20} aria-hidden="true" />
             </button>
           </div>
@@ -46,7 +46,7 @@ export default function ClientLogos() {
   const copy = messages.clientLogos
 
   return (
-    <section id="pilots" className="border-y border-brand-line bg-[#f0eee8]">
+    <section id="pilots" className="border-y border-brand-line bg-brand-surface">
       <div className="section-shell">
         <div className="mb-10 max-w-2xl">
           <p className="eyebrow">{copy.kicker}</p>
@@ -58,10 +58,10 @@ export default function ClientLogos() {
           return (
             <article key={pilot.id} className="grid items-center gap-8 lg:grid-cols-2 lg:gap-16">
               <div>
-                <img src={pilot.logo} alt={detail.logoAlt} width="285" height="147" loading="lazy" className="mb-6 h-auto w-36 object-contain" />
+                <img src={pilot.logo} alt={detail.logoAlt} width="285" height="147" loading="lazy" className="mb-6 h-auto w-36 rounded-control bg-white p-2 object-contain" />
                 <p className="mb-4 text-xs font-bold uppercase tracking-wider text-brand-muted">{detail.context}</p>
                 <p className="text-lg leading-relaxed">{detail.description}</p>
-                <div className="mt-8 grid gap-4 border-t border-brand-dark/20 pt-6 sm:grid-cols-2">
+                <div className="mt-8 grid gap-4 border-t border-brand-line pt-6 sm:grid-cols-2">
                   <div>
                     <p className="font-display text-xl font-bold">{t(`clientLogos.pilots.${pilot.id}.statsUsers`, { count: pilot.userCount })}</p>
                   </div>

@@ -21,20 +21,20 @@ export default function Pricing() {
           <h2 className="section-title font-display">
             {messages.pricing.title1}
             <br />
-            <span className="text-[#9c4700]">{messages.pricing.title2}</span>
+            <span className="text-brand-accent">{messages.pricing.title2}</span>
           </h2>
           <p className="body-copy mt-5">{messages.pricing.subtitle}</p>
         </div>
 
         <div className="mb-10 flex flex-col items-center gap-3">
           <p className="text-sm font-semibold text-brand-muted">{messages.pricing.durationLabel}</p>
-          <div role="group" aria-label={messages.pricing.durationLabel} className="inline-flex rounded-full border border-brand-line bg-white p-1">
+          <div role="group" aria-label={messages.pricing.durationLabel} className="inline-flex rounded-full border border-brand-line bg-brand-surface p-1">
             <button
               type="button"
               onClick={() => setBillingPeriod('day')}
               aria-pressed={billingPeriod === 'day'}
               className={`min-h-11 rounded-full px-5 py-2 text-sm font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-orange ${
-                billingPeriod === 'day' ? 'bg-brand-orange text-brand-ink' : 'text-brand-muted hover:text-brand-ink'
+                billingPeriod === 'day' ? 'bg-brand-orange text-brand-dark' : 'text-brand-muted hover:text-brand-ink'
               }`}
             >
               {messages.pricing.billingDay}
@@ -44,7 +44,7 @@ export default function Pricing() {
               onClick={() => setBillingPeriod('week')}
               aria-pressed={billingPeriod === 'week'}
               className={`min-h-11 rounded-full px-5 py-2 text-sm font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-orange ${
-                billingPeriod === 'week' ? 'bg-brand-orange text-brand-ink' : 'text-brand-muted hover:text-brand-ink'
+                billingPeriod === 'week' ? 'bg-brand-orange text-brand-dark' : 'text-brand-muted hover:text-brand-ink'
               }`}
             >
               {messages.pricing.billingWeek}
@@ -63,10 +63,10 @@ export default function Pricing() {
               <div
                 key={planId}
                 className={`flex h-full flex-col gap-6 rounded-3xl p-7 ${
-                  isEvent ? 'border-2 border-brand-orange bg-white shadow-lg shadow-brand-orange/10' : 'border border-brand-line bg-white'
+                  isEvent ? 'border-2 border-brand-orange bg-brand-surface shadow-lg shadow-brand-orange/10' : 'border border-brand-line bg-brand-surface'
                 }`}
               >
-                <p className="min-h-6 text-sm font-semibold text-brand-orange-dark">
+                <p className="min-h-6 text-sm font-semibold text-brand-accent">
                   {isEvent ? messages.pricing.recommended : '\u00a0'}
                 </p>
 
@@ -108,7 +108,7 @@ export default function Pricing() {
                     }
                     return (
                       <li key={j} className="flex items-start gap-3 text-sm leading-relaxed text-brand-ink">
-                        <Check size={16} aria-hidden="true" className="mt-0.5 shrink-0 text-brand-orange-dark" />
+                        <Check size={16} aria-hidden="true" className="mt-0.5 shrink-0 text-brand-accent" />
                         {text}
                       </li>
                     )
@@ -123,7 +123,7 @@ export default function Pricing() {
                     <ul className="flex flex-col gap-2">
                       {plan.services.map((s, j) => (
                         <li key={j} className="flex items-start gap-2 text-sm leading-relaxed text-brand-muted">
-                          <Check size={14} aria-hidden="true" className="mt-0.5 shrink-0 text-brand-orange-dark" />
+                          <Check size={14} aria-hidden="true" className="mt-0.5 shrink-0 text-brand-accent" />
                           {s}
                         </li>
                       ))}

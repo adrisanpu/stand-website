@@ -15,7 +15,8 @@
     "photoCounter": "Foto {{current}} de {{total}}"
   },
   "nav": {
-    "howItWorks": "Cómo funciona",
+    "howItWorks": "Plug & play",
+    "dataValue": "Datos y fidelización",
     "catalog": "Catálogo",
     "pricing": "Precios",
     "contact": "Contacto",
@@ -24,19 +25,14 @@
     "closeMenu": "Cerrar menú"
   },
   "hero": {
-    "kicker": "Experiencias y datos para eventos",
-    "title1": "Mejora cada visita",
-    "title2": "y recoge datos útiles",
-    "subtitle": "Stand ayuda a marcas y agencias a mejorar la experiencia de sus ferias y activaciones con juegos personalizables que invitan a participar y recopilan datos de participación y resultados para entender cómo responde la audiencia.",
-    "ctaCatalog": "Explorar experiencias",
-    "ctaFree": "Probar gratis",
-    "microcopy": "Plug & play: activa tu juego con un enlace, un QR o una pantalla.",
-    "visualAlt": "Pantallas táctiles horizontal y vertical para activaciones presenciales",
-    "visualCaption": "Usa tu propia pantalla o alquila una con nosotros como servicio adicional.",
-    "proof": "+500 participantes",
-    "visualLabel": "Tu marca. Cada interacción cuenta.",
-    "chip1": "Experiencia",
-    "chip2": "Datos de participación"
+    "kicker": "Juegos para marcas y eventos",
+    "title1": "Juegos que conectan",
+    "title2": "tu marca con las personas",
+    "subtitle": "Personaliza juegos para ferias y eventos. Invita a participar y consulta los datos de cada experiencia.",
+    "ctaContact": "Hablemos de tu evento",
+    "ctaCatalog": "Ver juegos",
+    "microcopy": "Con un enlace, un QR o una pantalla. Tú eliges.",
+    "proof": "+500 participantes"
   },
   "howItWorks": {
     "kicker": "Cómo funciona",
@@ -101,7 +97,10 @@
     "title2": "activar tu espacio",
     "subtitle": "Juegos con mecánicas distintas para ferias y activaciones. Personaliza la experiencia visual para acercarla a tu marca.",
     "scrollHint": "Desliza para ver todas las experiencias",
+    "scrollPrevious": "Ver juegos anteriores",
+    "scrollNext": "Ver más juegos",
     "tryGame": "Probar juego",
+    "previewUnavailable": "Demo todavía no disponible",
     "featuredLabel": "Para ferias y activaciones",
     "socialLabel": "Para conectar a las personas",
     "games": [
@@ -149,8 +148,47 @@
         "tag": "Puntería y habilidad",
         "title": "BASKET",
         "description": "Desliza para lanzar a una canasta en movimiento en un arcade 3D. Tienes 30 segundos y un intento para sumar puntos y subir en el ranking."
+      },
+      {
+        "tag": "Conducción y reflejos",
+        "title": "DRIVE",
+        "description": "Conduce por la costa de Barcelona en un arcade 3D. Esquiva el tráfico y los obstáculos y recorre la máxima distancia para subir en el ranking."
+      },
+      {
+        "tag": "Deducción y conversación",
+        "title": "IMPOSTOR",
+        "description": "Todos conocen la palabra secreta menos el impostor. Comparte pistas, escucha a los demás y vota para descubrir quién está disimulando."
       }
     ]
+  },
+  "dataValue": {
+    "kicker": "Más allá del juego",
+    "title": "Convierte la participación en conocimiento y relaciones",
+    "subtitle": "Del juego a la relación: reúne registros, respuestas y resultados para conocer a tu audiencia y dar continuidad a cada interacción.",
+    "features": {
+      "registration": {
+        "title": "Registro y recogida de datos",
+        "description": "Recoge los contactos que configures para tu evento, con email verificado y los consentimientos correspondientes antes de participar."
+      },
+      "crm": {
+        "title": "Un CRM para tus activaciones",
+        "description": "Centraliza contactos, busca y filtra por evento. Consulta su historial de participación y premios y exporta los datos disponibles según tu plan."
+      },
+      "questionnaire": {
+        "title": "Cuestionarios para conocerlos",
+        "description": "Conoce intereses, preferencias y valoraciones con preguntas de selección única, múltiple y escalas: información cualitativa junto al juego."
+      },
+      "analytics": {
+        "title": "Analítica para entender tu evento",
+        "description": "Entiende la participación con la evolución de registros, resultados, respuestas por pregunta y premios asignados y entregados."
+      },
+      "rewards": {
+        "title": "Premios y fidelización",
+        "description": "Configura premios y condiciones; controla asignaciones, entregas e historial. Con una integración de fidelización activa, conecta tu club de clientes con su consentimiento específico."
+      }
+    },
+    "note": "Exportaciones, servicios de analítica e integraciones según plan y configuración. El CRM reúne contactos, participaciones y premios; no sustituye la automatización comercial.",
+    "cta": "Hablemos de tus objetivos"
   },
   "mobileCta": {
     "label": "Ver planes",

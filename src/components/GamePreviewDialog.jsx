@@ -33,7 +33,7 @@ export default function GamePreviewDialog({ game, locale, onClose }) {
       onClick={(event) => {
         if (event.target === event.currentTarget) event.currentTarget.close()
       }}
-      className="fixed m-auto h-[calc(100dvh-1rem)] max-h-none w-[calc(100%-1rem)] max-w-5xl overflow-hidden rounded-card border border-brand-line bg-white p-0 text-brand-ink shadow-2xl backdrop:bg-black/70 sm:h-[96dvh] sm:w-[calc(100%-2rem)]"
+      className="fixed m-auto h-[calc(100dvh-1rem)] max-h-none w-[calc(100%-1rem)] max-w-5xl overflow-hidden rounded-card border border-brand-line bg-brand-surface p-0 text-brand-ink shadow-2xl backdrop:bg-black/70 sm:h-[96dvh] sm:w-[calc(100%-2rem)]"
     >
       <div className="flex h-full min-h-0 flex-col">
         <header className="flex shrink-0 items-center justify-between gap-4 border-b border-brand-line px-5 py-3 sm:px-7">
@@ -46,11 +46,11 @@ export default function GamePreviewDialog({ game, locale, onClose }) {
           <div className="flex shrink-0 items-center gap-2">
             <button type="button" onClick={() => setReset(value => value + 1)}
               aria-label={locale === 'en' ? 'Reset preview' : 'Reiniciar prueba'}
-              className="flex h-11 w-11 items-center justify-center rounded-full border border-brand-line hover:bg-brand-paper">
+              className="flex h-11 w-11 items-center justify-center rounded-full border border-brand-line hover:bg-brand-raised">
               <RotateCcw size={20} aria-hidden="true" />
             </button>
             <button type="button" onClick={() => dialogRef.current?.close()} aria-label={closeLabel}
-              className="flex h-11 w-11 items-center justify-center rounded-full border border-brand-line hover:bg-brand-paper">
+              className="flex h-11 w-11 items-center justify-center rounded-full border border-brand-line hover:bg-brand-raised">
               <X size={20} aria-hidden="true" />
             </button>
           </div>

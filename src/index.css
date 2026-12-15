@@ -4,6 +4,7 @@
 
 @layer base {
   html {
+    color-scheme: light;
     scroll-behavior: smooth;
     scroll-padding-top: 6rem;
   }
@@ -13,11 +14,11 @@
   }
 
   ::selection {
-    @apply bg-brand-orange/40 text-brand-dark;
+    @apply bg-brand-orange text-brand-dark;
   }
 
   :focus-visible {
-    outline: 3px solid #8c4300;
+    outline: 3px solid #ff931f;
     outline-offset: 4px;
   }
 
@@ -36,7 +37,7 @@
   }
 
   .eyebrow {
-    @apply mb-4 text-xs font-bold uppercase tracking-[0.18em] text-brand-muted;
+    @apply mb-4 text-xs font-bold uppercase tracking-[0.18em] text-brand-accent;
   }
 
   .section-title {
@@ -52,15 +53,59 @@
   }
 
   .button-secondary {
-    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-control border border-brand-line px-6 py-3 text-center text-sm font-bold text-brand-ink transition-colors hover:border-brand-ink hover:bg-white;
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-control border border-brand-line bg-brand-surface px-6 py-3 text-center text-sm font-bold text-brand-ink transition-colors hover:border-brand-orange hover:bg-brand-raised;
   }
 
   .text-link {
-    @apply inline-flex min-h-12 items-center gap-2 text-sm font-bold underline decoration-brand-line underline-offset-4 transition-colors hover:decoration-brand-ink;
+    @apply inline-flex min-h-12 items-center gap-2 text-sm font-bold underline decoration-brand-orange/60 underline-offset-4 transition-colors hover:text-brand-accent hover:decoration-brand-orange;
   }
 
   .field {
-    @apply w-full rounded-control border border-brand-line bg-white px-4 py-3 text-base text-brand-ink placeholder:text-brand-muted;
+    @apply w-full rounded-control border border-brand-line bg-brand-paper px-4 py-3 text-base text-brand-ink placeholder:text-brand-muted;
+  }
+
+  .hero-stage {
+    min-height: clamp(40rem, calc(100svh - 5rem), 52rem);
+  }
+
+  .hero-stage::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+      radial-gradient(ellipse at center, rgb(250 248 245 / 98%) 0%, rgb(250 248 245 / 93%) 35%, rgb(250 248 245 / 45%) 85%),
+      linear-gradient(to bottom, rgb(250 248 245 / 20%) 60%, #faf8f5 100%);
+  }
+
+  .hero-stage :focus-visible {
+    @apply outline-brand-orange;
+  }
+
+  .hero-mosaic {
+    --mosaic-gap: clamp(0.75rem, 1.4vw, 1.25rem);
+    top: 50%;
+    left: 50%;
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: var(--mosaic-gap);
+    width: clamp(70rem, 135vw, 130rem);
+    transform: translate(-50%, -50%) rotate(-12deg);
+  }
+
+  .hero-mosaic-column {
+    display: grid;
+    align-content: start;
+    gap: var(--mosaic-gap);
+  }
+
+  .hero-mosaic-column:nth-child(even) {
+    transform: translateY(-12%);
+  }
+
+  .catalog-rail {
+    scrollbar-color: #994500 #f2eee8;
+    scrollbar-width: thin;
   }
 }
 

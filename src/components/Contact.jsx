@@ -25,22 +25,22 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="section-shell bg-brand-ink text-white">
-      <div className="mx-auto max-w-6xl">
+    <section id="contact" className="border-t border-brand-line bg-brand-paper text-brand-ink">
+      <div className="section-shell">
         <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-2">
           <div>
             <p className="eyebrow">{messages.contact.kicker}</p>
             <h2 className="section-title font-display">
               {messages.contact.title1}
               <br />
-              <span className="text-brand-orange">{messages.contact.title2}</span>
+              <span className="text-brand-accent">{messages.contact.title2}</span>
             </h2>
-            <p className="body-copy mt-5 text-white/80">{messages.contact.intro}</p>
+            <p className="body-copy mt-5">{messages.contact.intro}</p>
 
             <div className="mt-8">
               <a
                 href="mailto:contact@playstand.app"
-                className="group inline-flex min-h-12 items-center gap-3 text-white underline decoration-brand-orange underline-offset-4 transition-colors hover:text-brand-orange focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-orange"
+                className="group inline-flex min-h-12 items-center gap-3 text-brand-ink underline decoration-brand-orange underline-offset-4 transition-colors hover:text-brand-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-orange"
               >
                 <Mail size={18} aria-hidden="true" />
                 <span>{messages.contact.emailDirect}: contact@playstand.app</span>
@@ -48,7 +48,7 @@ export default function Contact() {
             </div>
           </div>
 
-          <form onSubmit={handleSubmit} className="flex flex-col gap-5 rounded-3xl border border-white/20 bg-white p-6 text-brand-ink sm:p-8">
+          <form onSubmit={handleSubmit} className="flex flex-col gap-5 rounded-card border border-brand-line bg-brand-surface p-6 text-brand-ink sm:p-8">
             <h3 className="text-xl font-bold">{messages.contact.formTitle}</h3>
             <div>
               <label htmlFor="contact-name" className="mb-2 block text-sm font-semibold">{messages.contact.labelName}</label>
@@ -61,7 +61,7 @@ export default function Contact() {
                 value={form.name}
                 onChange={handleChange}
                 placeholder={messages.contact.placeholderName}
-                className="field w-full bg-brand-paper text-brand-ink placeholder:text-brand-muted focus:border-brand-ink focus:outline-none focus:ring-4 focus:ring-amber-300 focus-visible:outline-none"
+                className="field focus:border-brand-orange focus:outline-none focus:ring-2 focus:ring-brand-orange focus-visible:outline-none"
               />
             </div>
             <div>
@@ -75,7 +75,7 @@ export default function Contact() {
                 value={form.email}
                 onChange={handleChange}
                 placeholder={messages.contact.placeholderEmail}
-                className="field w-full bg-brand-paper text-brand-ink placeholder:text-brand-muted focus:border-brand-ink focus:outline-none focus:ring-4 focus:ring-amber-300 focus-visible:outline-none"
+                className="field focus:border-brand-orange focus:outline-none focus:ring-2 focus:ring-brand-orange focus-visible:outline-none"
               />
             </div>
             <div>
@@ -89,7 +89,7 @@ export default function Contact() {
                 value={form.message}
                 onChange={handleChange}
                 placeholder={messages.contact.placeholderMessage}
-                className="field w-full resize-y bg-brand-paper text-brand-ink placeholder:text-brand-muted focus:border-brand-ink focus:outline-none focus:ring-4 focus:ring-amber-300 focus-visible:outline-none"
+                className="field resize-y focus:border-brand-orange focus:outline-none focus:ring-2 focus:ring-brand-orange focus-visible:outline-none"
               />
             </div>
             <button type="submit" aria-describedby="contact-draft-note" className="button-primary w-full">
